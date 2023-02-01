@@ -1,0 +1,1 @@
+* [Releases](https://github.com/CrissNamon/aide/releases) ![release](https://img.shields.io/github/v/release/crissnamon/aide?include_prereleases)
