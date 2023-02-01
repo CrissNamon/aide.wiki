@@ -1,3 +1,0 @@
-# BooleanOptional
-
-# String Optional
