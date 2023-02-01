@@ -2,6 +2,7 @@ Aide Optional contains:
 
 * Optional classes for different types
 * Conditionals
+* Utils
 
 # Optionals
 
@@ -14,3 +15,7 @@ Aide Optional contains:
 ## IfTrue Conditional
 
 ## When Conditional
+
+# Utils
+
+## ObjectUtil
