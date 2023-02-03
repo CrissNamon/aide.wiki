@@ -12,7 +12,7 @@ Aide provides you tools to easily create and manage all wrappers and can even ch
 Invokers are wrapper functions in which your methods will be wrapped. There are 2 types of invokers exist:
 
 ### Invoker
-Methods annotated as `@Invoker` can be used as 'generic` methods. It means they are not tied to specific signature, so one invoker can wrapped many functions. Only return type (void or not) and arguments count matter. Parameter types and return type (if it is not void) should be `Object` to return any type and accept any types of arguments.
+Methods annotated as `@Invoker` can be used as generic methods. It means they are not tied to specific signature, so one invoker can wrapped many functions. Only return type (void or not) and arguments count matter. Parameter types and return type (if it is not void) should be `Object` to return any type and accept any types of arguments.
 
 ### ExactInvoker
 Unlike `@Invoker` functions annotated as `@ExactInvoker` are strictly binded to their signatures. So they can only wrap methods with same signature. It means everything matter: return type (must be exactly the same, unlike `@Invoker`), parameter types and their count.
