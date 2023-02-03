@@ -4,7 +4,7 @@ Aide Reflection contains set of classes to simplify your work with reflection.
 
 `LambdaWrapperHolder` allows you to wrap reflected methods into lambda expressions dynamically using `LambdaMetaFactory`. Such wrapped methods can be called as fast as direct invocation unlike standard reflective call.
 
-`LambdaMetafactory` is not 'generic' way to call methods, it means you can't just create one wrapper function and use it to call any method. 
+`LambdaMetafactory` is not generic way to call methods, it means you can't just create one wrapper function and use it to call any method. 
 Aide provides you tools to easily create and manage all wrappers and can even choose what wrapper to use. 
 
 ## Invokers
