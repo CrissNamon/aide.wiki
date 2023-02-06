@@ -193,7 +193,3 @@ setHolder.invoke(caller, "hello");
 ```
 #### External wrapper
 External wrapping is exactly the same as `wrap` and `wrapExact` except return type: it will be `MethodHolder`. See example in `wrap` section.
-
-# ReflectionUtil
-
-# AnnotationProcessor
