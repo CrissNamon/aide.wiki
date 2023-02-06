@@ -15,9 +15,9 @@ LambdaWrapperHolder lambdaWrapperHolder = LambdaWrapperHolder.DEFAULT;
 Method staticMethod = ReflectionUtil.getMethod(TestClass.class, "staticMethod", String.class);
 // Wrap static method
 // LambdaWrapper - default wrapper interface from Aide
-// Test class - caller class
+// Void - caller class, in case of static method we don't need caller, so Void
 // Integer - return type
-MethodHolder<LambdaWrapper, TestClass, Integer> staticHolder = lambdaWrapperHolder.wrapSafe(staticMethod);
+MethodHolder<LambdaWrapper, Void, Integer> staticHolder = lambdaWrapperHolder.wrapSafe(staticMethod);
 // Invoke static method without caller
 int staticResult = staticHolder.invokeStatic("Hello");
 ```
